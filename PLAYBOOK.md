@@ -1,6 +1,6 @@
 # PLAYBOOK — Custo por resultado, da pasta vazia ao kit funcionando
 
-[Guia](https://inematds.github.io/custo-por-resultado/guia/) · [README](README.md) · **Playbook** · [Repositório](https://github.com/inematds/custo-por-resultado)
+[Guia](https://linnoff88-dev.github.io/arckhe-custo-por-resultado/guia/) · [README](README.md) · **Playbook** · [Repositório](https://github.com/linnoff88-dev/arckhe-custo-por-resultado)
 
 ## 1. O que você vai construir
 
@@ -156,7 +156,7 @@ modelo sem preço caindo em padrao, e a linha de comando com --ultimas 1 --anoni
 python3 custo_tarefa.py --listar-projetos
 python3 custo_tarefa.py --projeto <parte-do-nome> --ultimas 5 --por-modelo
 # ou, de dentro da pasta do seu projeto:
-python3 ~/projetos/custo-por-resultado/custo_tarefa.py --aqui --ultimas 5
+python3 ~/projetos/arckhe-custo-por-resultado/custo_tarefa.py --aqui --ultimas 5
 python3 custo_tarefa.py --projeto <parte-do-nome> --desde 2026-11-01 --csv tarefas.csv
 ```
 
@@ -199,10 +199,10 @@ EXEMPLO - correção de bug com teste e pull request,6.00,45,80,=B4+C4/60*D4,500
 ```bash
 git add -A && git commit -m "kit custo-por-resultado"
 gh repo create <sua-conta>/custo-por-resultado --public --source=. --push
-gh api -X POST repos/<sua-conta>/custo-por-resultado/pages -f build_type=workflow
+gh api -X POST repos/<sua-conta>/arckhe-custo-por-resultado/pages -f build_type=workflow
 ```
 
-- **Conferência:** `curl -o /dev/null -s -w "%{http_code}" https://<sua-conta>.github.io/custo-por-resultado/guia/` → `200`
+- **Conferência:** `curl -o /dev/null -s -w "%{http_code}" https://<sua-conta>.github.io/arckhe-custo-por-resultado/guia/` → `200`
   (o primeiro deploy leva alguns minutos).
 
 ## 5. Agendamento e monitoramento (opcional)

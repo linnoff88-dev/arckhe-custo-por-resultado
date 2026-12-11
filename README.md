@@ -1,6 +1,6 @@
 # Custo por resultado
 
-[![Custo por resultado](guia/assets/banner.jpg)](https://inematds.github.io/custo-por-resultado/guia/)
+[![Custo por resultado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-custo-por-resultado/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,15 +12,15 @@ de cada sessão (uma tarefa). Junto vêm uma planilha para transformar esse cust
 de qual modelo usar em cada etapa, para pagar o modelo caro só onde ele faz diferença. Precisa de Python 3 e
 do histórico do Claude Code; nada sai da sua máquina.
 
-📖 **Guia (landing + como usar):** https://inematds.github.io/custo-por-resultado/guia/
-🎬 **Vídeo:** em breve, no canal do INEMA.
+📖 **Guia (landing + como usar):** https://linnoff88-dev.github.io/arckhe-custo-por-resultado/guia/
+🎬 **Vídeo:** em breve, no canal do ARCKHÉ AI.
 
 ## Comece pelo pedido (sem instalar nada à mão)
 
 Abra o Claude Code (ou o Codex) na pasta de um projeto seu e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/custo-por-resultado (README, custo_tarefa.py,
+Leia o repositório https://github.com/linnoff88-dev/arckhe-custo-por-resultado (README, custo_tarefa.py,
 MODELO-POR-ETAPA.md e a planilha). Depois, sem mudar nada no meu projeto:
 1. Baixe o kit numa pasta separada e, de dentro da pasta deste projeto, rode o custo_tarefa.py com
    --aqui --ultimas 10 --por-modelo (se não achar, use --listar-projetos e escolha a pasta deste projeto).
@@ -39,7 +39,7 @@ Não instale nem mude nada no meu projeto antes do meu sim.
 
 | # | Passo | Comando | Quem faz |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/custo-por-resultado && cd custo-por-resultado` | ⚙️ script |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-custo-por-resultado && cd custo-por-resultado` | ⚙️ script |
 | 2 | Conferir os preços | abrir `precos.json` e trocar os valores de exemplo pelos da página oficial do fornecedor | 🧠 você, na sessão |
 | 3 | Achar o projeto | `python3 custo_tarefa.py --listar-projetos` | ⚙️ script |
 | 4 | Medir as tarefas | de dentro do seu projeto: `python3 <kit>/custo_tarefa.py --aqui --ultimas 10 --por-modelo` (ou `--projeto <nome>`) | ⚙️ script |
@@ -129,10 +129,10 @@ preço caindo no `padrao`, e a linha de comando com `--ultimas`, `--anonimo` e `
 
 ## Três visões
 
-- **Roadmap (entender):** o [guia](https://inematds.github.io/custo-por-resultado/guia/).
+- **Roadmap (entender):** o [guia](https://linnoff88-dev.github.io/arckhe-custo-por-resultado/guia/).
 - **Playbook (construir do zero):** [PLAYBOOK.md](PLAYBOOK.md).
 - **Kit (usar agora):** este repositório.
 
 ## Licença
 
-MIT. Conteúdo grátis do [INEMA.CLUB](https://inema.club).
+MIT. Conteúdo grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-custo-por-resultado).
